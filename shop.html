@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse research-grade peptides and compounds by category. High-purity, third-party tested, for laboratory and scientific research use only." />
+  <title>Shop Research Compounds — Apex Research Peptides</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Apex Research Peptides home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <circle cx="16" cy="6" r="3.2" fill="currentColor"/><circle cx="6" cy="22" r="3.2" fill="currentColor"/><circle cx="26" cy="22" r="3.2" fill="currentColor"/>
+            <path d="M16 8.5 8 19.5M16 8.5 24 19.5M9 22h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">Apex<strong>Research</strong></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="coa.html">COA Library</a>
+        <a href="contact.html" class="nav-cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="page-hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> Shop</nav>
+        <span class="eyebrow"><span class="dot"></span> Research Use Only</span>
+        <h1>Research Compound Catalog</h1>
+        <p class="lede">High-purity peptides and compounds for laboratory study. Every product ships with a batch-specific certificate of analysis.</p>
+      </div>
+    </section>
+
+    <!-- RUO NOTICE -->
+    <div class="ruo-strip">
+      <div class="container"><span>⚠</span> All products are sold strictly for laboratory and scientific research. <strong>Not for human or animal consumption.</strong></div>
+    </div>
+
+    <!-- SHOP -->
+    <section class="section shop-section">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter by research category">
+            <button class="filter-tab active" data-filter="all">All</button>
+            <button class="filter-tab" data-filter="metabolic">Metabolic</button>
+            <button class="filter-tab" data-filter="recovery">Recovery</button>
+            <button class="filter-tab" data-filter="longevity">Longevity</button>
+            <button class="filter-tab" data-filter="cognitive">Cognitive</button>
+          </div>
+          <div class="shop-search">
+            <input type="search" id="shopSearch" placeholder="Search compounds…" aria-label="Search compounds" />
+          </div>
+        </div>
+
+        <p class="result-count" id="resultCount"></p>
+
+        <div class="product-grid" id="productGrid">
+
+          <!-- Metabolic -->
+          <article class="product-card" data-category="metabolic" data-name="AOD-9604">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80&auto=format&fit=crop" alt="AOD-9604 research peptide vial" loading="lazy" /><span class="purity-tag">99.2%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Metabolic</span>
+              <h3>AOD-9604</h3>
+              <p class="product-spec">5&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$48.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="metabolic" data-name="MOTS-c">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1583324113626-70df0f4deaab?w=500&q=80&auto=format&fit=crop" alt="MOTS-c research peptide vial" loading="lazy" /><span class="purity-tag">99.4%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Metabolic</span>
+              <h3>MOTS-c</h3>
+              <p class="product-spec">10&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$62.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="metabolic" data-name="Tesamorelin">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500&q=80&auto=format&fit=crop" alt="Tesamorelin research peptide vial" loading="lazy" /><span class="purity-tag">99.1%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Metabolic</span>
+              <h3>Tesamorelin</h3>
+              <p class="product-spec">5&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$74.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <!-- Recovery -->
+          <article class="product-card" data-category="recovery" data-name="BPC-157">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1581595219315-a187dd40c322?w=500&q=80&auto=format&fit=crop" alt="BPC-157 research peptide vial" loading="lazy" /><span class="purity-tag">99.6%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Recovery</span>
+              <h3>BPC-157</h3>
+              <p class="product-spec">5&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$45.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="recovery" data-name="TB-500">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1564325724739-bae0bd08762c?w=500&q=80&auto=format&fit=crop" alt="TB-500 research peptide vial" loading="lazy" /><span class="purity-tag">99.3%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Recovery</span>
+              <h3>TB-500</h3>
+              <p class="product-spec">5&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$58.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="recovery" data-name="GHK-Cu">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=500&q=80&auto=format&fit=crop" alt="GHK-Cu research peptide vial" loading="lazy" /><span class="purity-tag">99.0%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Recovery</span>
+              <h3>GHK-Cu</h3>
+              <p class="product-spec">50&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$52.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <!-- Longevity -->
+          <article class="product-card" data-category="longevity" data-name="Epithalon">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=500&q=80&auto=format&fit=crop" alt="Epithalon research peptide vial" loading="lazy" /><span class="purity-tag">99.5%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Longevity</span>
+              <h3>Epithalon</h3>
+              <p class="product-spec">10&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$54.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="longevity" data-name="NAD+">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1576671081837-49000212a370?w=500&q=80&auto=format&fit=crop" alt="NAD+ research compound vial" loading="lazy" /><span class="purity-tag">99.2%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Longevity</span>
+              <h3>NAD+</h3>
+              <p class="product-spec">100&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$89.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="longevity" data-name="Glutathione">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=500&q=80&auto=format&fit=crop" alt="Glutathione research compound vial" loading="lazy" /><span class="purity-tag">99.1%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Longevity</span>
+              <h3>Glutathione</h3>
+              <p class="product-spec">600&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$66.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <!-- Cognitive -->
+          <article class="product-card" data-category="cognitive" data-name="Semax">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1602052793312-b99c2a9ee797?w=500&q=80&auto=format&fit=crop" alt="Semax research peptide vial" loading="lazy" /><span class="purity-tag">99.3%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Cognitive</span>
+              <h3>Semax</h3>
+              <p class="product-spec">30&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$57.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cognitive" data-name="Selank">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1631556097152-c39479bbff93?w=500&q=80&auto=format&fit=crop" alt="Selank research peptide vial" loading="lazy" /><span class="purity-tag">99.4%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Cognitive</span>
+              <h3>Selank</h3>
+              <p class="product-spec">10&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$51.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cognitive" data-name="Dihexa">
+            <div class="product-media placeholder has-img"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=500&q=80&auto=format&fit=crop" alt="Dihexa research compound vial" loading="lazy" /><span class="purity-tag">98.9%</span></div>
+            <div class="product-body">
+              <span class="cat-pill">Cognitive</span>
+              <h3>Dihexa</h3>
+              <p class="product-spec">10&nbsp;mg · Lyophilized · Vial</p>
+              <div class="product-foot"><span class="price">$78.00</span><a href="contact.html" class="btn btn-primary btn-sm">Inquire</a></div>
+              <a href="coa.html" class="coa-link">View COA →</a>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="no-results" id="noResults" hidden>No compounds match your search. <button class="link-arrow" id="clearFilters">Clear filters</button></p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section final-cta">
+      <div class="placeholder placeholder-cta has-img" aria-hidden="true"><img src="https://images.unsplash.com/photo-1518152006812-edab29b069ac?w=1600&q=80&auto=format&fit=crop" alt="" loading="lazy" /></div>
+      <div class="container cta-inner">
+        <h2>Need a compound you don't see?</h2>
+        <p>Our team can source and document custom research requirements.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary btn-lg">Request a Compound</a>
+          <a href="coa.html" class="btn btn-ghost btn-lg">Browse COAs</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer></div>
+  <script src="script.js"></script>
+</body>
+</html>
